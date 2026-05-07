@@ -8,5 +8,6 @@ my name is shamanth a robotics and artificial intelligence student
 
 -  contact detail :-
                      shamanthmarga@gmail.com
+   
                      https://www.linkedin.com/in/shamanthm/
   
