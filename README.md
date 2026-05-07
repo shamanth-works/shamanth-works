@@ -7,7 +7,6 @@ my name is shamanth a robotics and artificial intelligence student
 - 🌱 I’m currently learning and improving my knowledge of python and java programming language
 
 -  contact detail :-
-                     shamanthmarga@gmail.com
-   
+                     shamanthmarga@gmail.com 
                      https://www.linkedin.com/in/shamanthm/
   
